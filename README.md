@@ -55,7 +55,7 @@ Every write operation is previewed through `describe_operation` and waits for yo
 - **Hosted-only connector with no local executable code:** This package contains only JSON manifests, Markdown skills, and an icon—no local scripts, binaries, background daemons, or embedded credentials.
 - **Network calls:** When enabled and authenticated, MCP tool calls go only to `https://app.warm.io/mcp` over HTTPS.
 - **Read-only bank connections:** Warm connects to financial institutions read-only through Plaid. Neither Warm nor your AI agent can move money, transfer funds, or initiate payments.
-- **Personal info filter:** When enabled (default for hosted read-only access), merchant names, descriptions, notes, and tags are omitted from `get_transactions`.
+- **Personal info filter:** When enabled, `get_transactions` omits merchant names, descriptions, notes, and tags, while extended tools (`find_transactions`, `get_findings`, and `read_operation`) scrub emails, phone numbers, card numbers, and custom redaction terms.
 - **No financial advice:** Warm reports financial facts and catalog data from your accounts; it does not provide investment, tax, legal, or insurance advice.
 
 ## Links

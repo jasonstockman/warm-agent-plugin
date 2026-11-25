@@ -31,13 +31,13 @@ Follow this workflow when checking a user's Warm finances through the `warm` MCP
 Warm tools use different sign conventions—always verify which tool produced each number before interpreting or totaling:
 
 - `get_transactions`: **positive** amounts are **money out** (spending/expenses), and **negative** amounts are **money in** (income/credits).
-- `find_transactions` and `get_findings`: **negative** amounts are **money out**, and **positive** amounts are **money in**. (`payment_due` owed amounts are positive numbers.)
+- `find_transactions` and `get_findings`: **negative** amounts are **money out**, and **positive** amounts are **money in** (`payment_due` owed amounts such as `minimum_payment` and `statement_balance` are positive numbers).
 
 Present plain-language spending and inflow totals clearly without reversing signs.
 
 ## 4. Personal info filter and privacy
 
-- By default, Warm's personal-info filter omits merchant names, transaction descriptions, notes, and tags from `get_transactions` (and `read_operation` follows the user's filter setting).
+- By default, Warm's personal-info filter omits merchant names, transaction descriptions, notes, and tags from `get_transactions`, while `find_transactions`, `get_findings`, and `read_operation` keep record names and scrub emails, SSNs, phone numbers, card numbers, 10+ digit numbers, and custom redaction terms.
 - Never guess or fabricate merchant names when they are omitted. State clearly what fields the response includes, and let the user know they can adjust the personal-info filter in Warm Settings if they want merchant names included.
 
 ## 5. Voice and boundaries
