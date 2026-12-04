@@ -1,6 +1,7 @@
 # Warm Agent Plugin & Skills
 
 [![Warm MCP connector](https://glama.ai/mcp/connectors/io.warm/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.warm/mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/jasonstockman-warm-agent-plugin-tguw7g?v=0063abb47edb466f9e9d4b46698043ba)](https://m8ven.ai/mcp/jasonstockman-warm-agent-plugin-tguw7g?s=readme)
 
 Connect your AI agent to [Warm](https://warm.io) through Warm's hosted Streamable HTTP MCP server (`https://app.warm.io/mcp`), paired with workflow skills for financial check-ins, approved record updates, and confirmed credit card benefits.
 
